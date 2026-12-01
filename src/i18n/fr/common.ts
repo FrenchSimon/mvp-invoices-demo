@@ -4,7 +4,7 @@ import type { Dictionary } from "../dictionaries";
 export const common: Dictionary["common"] = {
   bar: {
     label: "À propos de cette démo",
-    tagline: "Démo de portfolio · données fictives",
+    tagline: "Outil fictif – Réalisé par Simon Dabin",
     readCode: "Voir le code",
     newTab: "(s'ouvre dans un nouvel onglet)",
     language: "Langue",

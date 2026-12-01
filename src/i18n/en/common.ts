@@ -2,7 +2,7 @@
 export const common = {
   bar: {
     label: "About this demo",
-    tagline: "Portfolio demo · sample data",
+    tagline: "Fictional tool – Made by Simon Dabin",
     readCode: "Read the code",
     newTab: "(opens in a new tab)",
     language: "Language",
