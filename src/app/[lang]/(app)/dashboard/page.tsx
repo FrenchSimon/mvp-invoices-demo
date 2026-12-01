@@ -88,8 +88,10 @@ async function Dashboard() {
         <PrimaryLink href="/invoices/new">{d.newInvoice}</PrimaryLink>
       </div>
 
-      {/* Trois montants côte à côte, séparés par des filets verticaux (DESIGN.md). */}
-      <div className="mb-12 flex flex-wrap border-t border-b border-t-rule-strong border-b-border">
+      {/* Trois montants côte à côte, séparés par des filets verticaux (DESIGN.md) ; l'un
+          sous l'autre avant md. Une grille, pas flex-wrap : un montant passé à la ligne
+          gardait le filet et le retrait d'une colonne. */}
+      <div className="mb-12 grid border-t md:grid-cols-3 border-b border-t-rule-strong border-b-border">
         <Amount label={d.received} cents={totals.paidThisMonth} locale={locale} first />
         <Amount label={d.pending} cents={totals.pending} locale={locale} />
         <Amount
@@ -135,7 +137,7 @@ function Amount({
 }) {
   return (
     <div
-      className={`flex-[1_1_240px] py-5 ${first ? "pr-6" : "border-border px-0 max-sm:border-t sm:border-l sm:px-6"}`}
+      className={`min-w-0 py-5 ${first ? "pr-6" : "border-border px-0 max-md:border-t md:border-l md:px-6"}`}
     >
       <div className={alert ? "font-semibold text-destructive" : "text-muted-foreground"}>{label}</div>
       <div className={`font-heading text-4xl tabular-nums ${alert ? "text-destructive" : ""}`}>{formatMoney(cents, locale)}</div>

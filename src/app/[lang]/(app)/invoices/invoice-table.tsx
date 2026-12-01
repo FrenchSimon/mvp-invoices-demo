@@ -47,14 +47,14 @@ export async function InvoiceTable({ invoices }: { invoices: InvoiceSummary[] })
         <tbody className="tabular-nums">
           {invoices.map((inv) => (
             <tr key={inv.id} className="border-b border-border">
-              <td className="py-3.5 pr-4">
+              <td className="py-3.5 pr-4 whitespace-nowrap">
                 <Link href={`/invoices/${inv.id}`} className="font-semibold">
                   {inv.number}
                 </Link>
               </td>
               <td className="py-3.5 pr-4">{inv.client_name}</td>
-              <td className="py-3.5 pr-4">{formatDate(inv.issue_date, locale)}</td>
-              <td className="py-3.5 pr-4">{formatDate(inv.due_date, locale)}</td>
+              <td className="py-3.5 pr-4 whitespace-nowrap">{formatDate(inv.issue_date, locale)}</td>
+              <td className="py-3.5 pr-4 whitespace-nowrap">{formatDate(inv.due_date, locale)}</td>
               <td
                 className={`py-3.5 pr-4 text-right whitespace-nowrap ${inv.display_status === "overdue" ? "text-destructive" : ""}`}
               >
