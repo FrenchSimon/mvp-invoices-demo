@@ -72,7 +72,9 @@ export default async function Home() {
         <section id="pricing" className="mx-auto w-full max-w-[1120px] scroll-mt-6 px-4 pb-20 sm:px-8">
           <div className="border-t border-border pt-12">
             <h2 className="mb-8 text-3xl sm:text-4xl">{l.plansHeading}</h2>
-            <div className="flex flex-wrap">
+            {/* Deux colonnes dès sm : avec flex-wrap, les formules passaient l'une sous l'autre
+                entre 640 et ~700 px tout en gardant la bordure et le retrait des colonnes. */}
+            <div className="grid sm:grid-cols-2">
               <Plan
                 name={l.free.name}
                 price={l.free.price}
@@ -122,7 +124,7 @@ function Plan({
   children: React.ReactNode;
 }) {
   return (
-    <div className={cn("min-w-0 flex-[1_1_320px]", className)}>
+    <div className={cn("min-w-0", className)}>
       <h3 className={cn("font-sans text-lg font-semibold", highlight && "text-destructive")}>{name}</h3>
       <p className="mt-2 mb-4 font-heading text-[44px] leading-tight">
         {price}
