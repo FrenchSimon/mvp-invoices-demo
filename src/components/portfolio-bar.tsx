@@ -1,6 +1,7 @@
 import { ArrowUpRight } from "lucide-react";
 import { Suspense } from "react";
 import { getI18n } from "@/i18n/server";
+import { DemoButton } from "./demo-button";
 import { demoFocusRing } from "./focus-ring";
 import { LanguageSwitch, LanguageSwitchFallback } from "./language-switch";
 
@@ -11,7 +12,8 @@ export const SOURCE_CODE: string | null = "https://github.com/FrenchSimon/mvp-in
  * Barre sombre au-dessus de chaque page, pour les personnes qui évaluent la démo
  * (même dessin que Kinora). Elle présente le produit sans en faire partie :
  * Billnote et ses données sont fictifs.
- * Ligne 1 : ce que c'est, et le choix FR / EN à droite. Ligne 2 : le lien vers le code.
+ * Ligne 1 : ce que c'est, et le choix FR / EN à droite. Ligne 2 : « Try the demo »
+ * (même action que le bouton de l'accueil ; déjà connecté, il ouvre l'app) et le lien vers le code.
  */
 export async function PortfolioBar() {
   const { locale, t } = await getI18n();
@@ -26,21 +28,24 @@ export async function PortfolioBar() {
             <LanguageSwitch locale={locale} label={bar.language} names={bar.switchTo} />
           </Suspense>
         </div>
-        {SOURCE_CODE ? (
-          <div className="flex flex-wrap items-center gap-x-2 sm:gap-x-3">
+        <div className="flex flex-wrap items-center gap-x-4 sm:gap-x-6">
+          <DemoButton
+            className={`inline-flex min-h-11 cursor-pointer items-center font-semibold text-demo-foreground underline underline-offset-4 ${demoFocusRing}`}
+          />
+          {SOURCE_CODE ? (
             <a
               href={SOURCE_CODE}
               target="_blank"
               rel="noopener noreferrer"
-              className={`mr-auto inline-flex min-h-11 items-center gap-1 font-semibold text-demo-foreground underline underline-offset-4 ${demoFocusRing}`}
+              className={`inline-flex min-h-11 items-center gap-1 font-semibold text-demo-foreground underline underline-offset-4 ${demoFocusRing}`}
             >
               {bar.readCode}
               {/* La flèche dit que le lien quitte le site ; les lecteurs d'écran ont le texte. */}
               <ArrowUpRight aria-hidden="true" className="size-4" />
               <span className="sr-only"> {bar.newTab}</span>
             </a>
-          </div>
-        ) : null}
+          ) : null}
+        </div>
       </div>
     </aside>
   );
