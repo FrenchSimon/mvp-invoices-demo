@@ -30,6 +30,7 @@ export async function PortfolioBar() {
         </div>
         <div className="flex flex-wrap items-center gap-x-4 sm:gap-x-6">
           <DemoButton
+            onDark
             className={`inline-flex min-h-11 cursor-pointer items-center font-semibold text-demo-foreground underline underline-offset-4 ${demoFocusRing}`}
           />
           {SOURCE_CODE ? (
