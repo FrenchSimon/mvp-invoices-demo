@@ -48,7 +48,7 @@ Statuts, toujours avec leur libellé (jamais la couleur seule) :
 
 ## Navigation
 
-- Barre « Portfolio demo » au-dessus de chaque page, comme Kinora (fond `--demo` #1E2B24, texte `--demo-foreground` #F3EEE4, discret `--demo-muted` #C9C2B3). Ligne 1 : « Fictional tool – Made by Simon Dabin » (FR « Outil fictif – Réalisé par Simon Dabin ») à gauche, choix FR | EN à droite (langue courante en gras soulignée). Ligne 2 : « Try the demo » (même action que le bouton de l'accueil) puis « Read the code ↗ » (masqué si `SOURCE_CODE` est vide).
+- Barre « Portfolio demo » au-dessus de chaque page (fond `--demo` #1E2B24, texte `--demo-foreground` #F3EEE4, discret `--demo-muted` #C9C2B3). Ligne 1 : « Fictional tool – Made by Simon Dabin » (FR « Outil fictif – Réalisé par Simon Dabin ») à gauche, choix FR | EN à droite (langue courante en gras soulignée). Ligne 2 : « Try the demo » (même action que le bouton de l'accueil) puis « Read the code ↗ » (masqué si `SOURCE_CODE` est vide).
 
 - Barre du haut : logo B + nom de l'app (Billnote) à gauche, onglets texte à droite (Dashboard, Invoices, Clients, Settings). Onglet actif : texte en gras + soulignement terracotta de 2 px.
 - Admin : onglet en plus, visible seulement pour le rôle admin.

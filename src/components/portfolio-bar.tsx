@@ -9,8 +9,8 @@ import { LanguageSwitch, LanguageSwitchFallback } from "./language-switch";
 export const SOURCE_CODE: string | null = "https://github.com/FrenchSimon/mvp-invoices-demo";
 
 /**
- * Barre sombre au-dessus de chaque page, pour les personnes qui évaluent la démo
- * (même dessin que Kinora). Elle présente le produit sans en faire partie :
+ * Barre sombre au-dessus de chaque page, pour les personnes qui évaluent la démo.
+ * Elle présente le produit sans en faire partie :
  * Billnote et ses données sont fictifs.
  * Ligne 1 : ce que c'est, et le choix FR / EN à droite. Ligne 2 : « Try the demo »
  * (même action que le bouton de l'accueil ; déjà connecté, il ouvre l'app) et le lien vers le code.

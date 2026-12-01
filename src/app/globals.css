@@ -84,8 +84,8 @@
   --status-overdue: #9c4426;
   --status-overdue-foreground: #fff8f0;
 
-  /* Barre « Portfolio demo » au-dessus de chaque page : mêmes couleurs que Kinora,
-     pour que les deux démos se présentent de la même façon. */
+  /* Barre « Portfolio demo » au-dessus de chaque page : vert très sombre, distinct
+     des couleurs du produit, pour montrer qu'elle n'en fait pas partie. */
   --demo: #1e2b24;
   --demo-foreground: #f3eee4;
   --demo-muted: #c9c2b3;

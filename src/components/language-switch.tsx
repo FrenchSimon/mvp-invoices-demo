@@ -5,7 +5,7 @@ import type { Locale } from "@/i18n/config";
 import { cn } from "@/lib/utils";
 import { demoFocusRing } from "./focus-ring";
 
-// Ordre affiché : FR puis EN (même choix que Kinora).
+// Ordre affiché : FR puis EN.
 const ORDER: Locale[] = ["fr", "en"];
 
 type Props = { locale: Locale; label: string; names: Record<Locale, string> };
