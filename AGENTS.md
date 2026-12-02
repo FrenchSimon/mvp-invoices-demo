@@ -10,6 +10,8 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 # Billnote
 
+Never use em dashes (U+2014).
+
 Invoicing app for freelancers. See `README.md` for features and architecture, `DESIGN.md` for the visual system.
 
 ## Stack
